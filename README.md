@@ -6,6 +6,84 @@ I build software for small businesses and creators. If you spend hours chasing l
 
 **[Discuss a project](mailto:mamirkhanone@gmail.com?subject=Freelance%20project%20inquiry)** &nbsp; · &nbsp; [Portfolio](https://amirhussain-dev.github.io/) &nbsp; · &nbsp; [All repositories](https://github.com/amirhussain-dev?tab=repositories)
 
+## Design & engineering
+
+<table>
+<tr>
+<td width="50%" valign="top"><strong>UI/UX & frontend</strong><br><br><img width="234" alt="UI/UX & frontend tools" src="https://skillicons.dev/icons?i=figma,ts,react,nextjs,tailwind,vue&amp;theme=dark"><br><br>Figma · TypeScript · React · Next.js · Tailwind CSS · Vue.js</td>
+<td width="50%" valign="top"><strong>Backend & APIs</strong><br><br><img width="234" alt="Backend & APIs tools" src="https://skillicons.dev/icons?i=nodejs,express,py,fastapi,java,spring&amp;theme=dark"><br><br>Node.js · Express · Python · FastAPI · Java · Spring Boot</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><strong>Mobile apps</strong><br><br><img width="234" alt="Mobile apps tools" src="https://skillicons.dev/icons?i=react,flutter,dart,kotlin,swift,androidstudio&amp;theme=dark"><br><br>React Native · Flutter · Dart · Kotlin · Swift · Android</td>
+<td width="50%" valign="top"><strong>Databases & storage</strong><br><br><img width="234" alt="Databases & storage tools" src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,firebase,supabase&amp;theme=dark"><br><br>PostgreSQL · MySQL · MongoDB · Redis · Firebase · Supabase</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><strong>Languages</strong><br><br><img width="234" alt="Languages tools" src="https://skillicons.dev/icons?i=js,ts,py,java,php,dart&amp;theme=dark"><br><br>JavaScript · TypeScript · Python · Java · PHP · Dart</td>
+<td width="50%" valign="top"><strong>Cloud & DevOps</strong><br><br><img width="234" alt="Cloud & DevOps tools" src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,githubactions,git&amp;theme=dark"><br><br>AWS · Google Cloud · Docker · Kubernetes · GitHub Actions · Git</td>
+</tr>
+</table>
+
+### AI & automation
+
+I use **Whisper** for local transcription in [Caption Studio](https://amirhussain-dev.github.io/caption-studio/) and **Gemini** for air quality suggestions in [AeroKin](https://github.com/amirhussain-dev/AeroKin). My AI toolkit also includes OpenAI APIs, vector search, RAG, LangChain, LangGraph and MCP.
+
+### Explore my skills
+
+<details>
+<summary><b>UI/UX, frontend and testing</b></summary>
+
+- JavaScript, TypeScript and responsive interface design.
+- Semantic HTML and forms, responsive CSS, Flexbox, Grid, DOM events, Fetch, promises and async/await.
+- React components, hooks, state and routing. Next.js App Router, server rendering and Server Components.
+- shadcn/ui, TanStack Query, Zustand, Zod, progressive web apps, edge functions, lazy loading and Core Web Vitals.
+- Unit and end-to-end testing with Jest, Vitest, Playwright and Cypress. Debugging with logs and browser tools.
+- Figma, UI/UX design, WordPress themes and plugins, WooCommerce, Webflow, Framer, SEO and site performance.
+
+</details>
+
+<details>
+<summary><b>APIs, databases and cloud infrastructure</b></summary>
+
+- Django, PHP and Laravel alongside Node.js, FastAPI and Spring Boot.
+- REST and JSON, CRUD endpoints, middleware, validation, error handling, JWT and session authentication, Spring Security and environment secrets.
+- SQL, relational modeling, Hibernate, document databases, MongoDB Atlas and local storage.
+- Linux, shell commands, Git branches, commits, pull requests, code review and CI/CD with GitHub Actions and Fastlane.
+- AWS EC2 and S3, Google Cloud, Vercel, Render, Railway and Supabase.
+- Microservices, Redis caching, Kafka, RabbitMQ, Elasticsearch, the ELK stack, Prometheus and Grafana.
+
+</details>
+
+<details>
+<summary><b>Cross-platform, Android and iOS development</b></summary>
+
+- Swift, SwiftUI, Kotlin, Jetpack Compose and Dart.
+- React Native with Expo, Flutter with BLoC or Riverpod, navigation, state management, Firebase, maps, payments and app store releases.
+- Android lifecycles, Kotlin coroutines, Room, DataStore, Hilt dependency injection, Kotlin Multiplatform and Compose Multiplatform.
+- SwiftUI and UIKit, ARC, Swift concurrency, Combine, Core Data, SwiftData, Keychain and Instruments.
+
+</details>
+
+<details>
+<summary><b>AI applications, agents and on-device models</b></summary>
+
+- OpenAI, Gemini, Whisper, retrieval-augmented generation (RAG) and MCP.
+- LLM APIs, structured responses, streaming, embeddings, vector databases and document search with RAG.
+- Tool calling, agent memory, LangChain, LangGraph and Model Context Protocol (MCP).
+- LiteRT, Core ML, MediaPipe, LiteRT-LM, Gemini Nano and Apple Foundation Models.
+- Google ADK, Koog, Android App Functions and iOS App Intents.
+- AI-assisted development, debugging and code review with Cursor, GitHub Copilot, Claude and ChatGPT.
+
+</details>
+
+<details>
+<summary><b>Software engineering and project delivery</b></summary>
+
+- Data structures and algorithms, complexity analysis, object-oriented programming, database systems, operating systems and networking.
+- Design patterns, high-level and low-level system design, MVC, MVVM and Clean Architecture.
+- Technical communication in English, project scoping, estimates, demos, documentation, mentoring, stakeholder updates and ongoing maintenance.
+
+</details>
+
 ## Featured projects
 
 ### [Caption Studio](https://amirhussain-dev.github.io/caption-studio/) · Local AI transcription
@@ -42,63 +120,3 @@ A web app that helps families plan around winter smog. It uses Gemini to suggest
 I take on freelance websites, mobile apps, internal dashboards, API integrations and AI features. For creator projects, I can also help with editing and thumbnail design.
 
 [**Email me about your project**](mailto:mamirkhanone@gmail.com?subject=Freelance%20project%20inquiry) with the task you want to simplify, who will use it and any deadline you have in mind.
-
-## Technical skills
-
-**Web** · JavaScript, TypeScript, React, Next.js, Tailwind CSS, Vue.js  
-**Backend** · Node.js, Express, Python, FastAPI, Django, Java, Spring Boot, PHP, Laravel  
-**Data** · PostgreSQL, MySQL, MongoDB, Firebase, Supabase, Redis  
-**Mobile** · React Native, Expo, Flutter, Dart, Kotlin, Jetpack Compose, Swift, SwiftUI  
-**AI** · OpenAI, Gemini, Whisper, retrieval-augmented generation (RAG), LangChain, LangGraph, MCP  
-**Infrastructure** · Git, GitHub Actions, Docker, Kubernetes, AWS, Google Cloud
-
-<details>
-<summary><b>Frontend, design and testing</b></summary>
-
-- Semantic HTML and forms, responsive CSS, Flexbox, Grid, DOM events, Fetch, promises and async/await.
-- React components, hooks, state and routing. Next.js App Router, server rendering and Server Components.
-- shadcn/ui, TanStack Query, Zustand, Zod, progressive web apps, edge functions, lazy loading and Core Web Vitals.
-- Unit and end-to-end testing with Jest, Vitest, Playwright and Cypress. Debugging with logs and browser tools.
-- Figma, UI/UX design, WordPress themes and plugins, WooCommerce, Webflow, Framer, SEO and site performance.
-
-</details>
-
-<details>
-<summary><b>APIs, databases and cloud infrastructure</b></summary>
-
-- REST and JSON, CRUD endpoints, middleware, validation, error handling, JWT and session authentication, Spring Security and environment secrets.
-- SQL, relational modeling, Hibernate, document databases, MongoDB Atlas and local storage.
-- Linux, shell commands, Git branches, commits, pull requests, code review and CI/CD with GitHub Actions and Fastlane.
-- AWS EC2 and S3, Google Cloud, Vercel, Render, Railway and Supabase.
-- Microservices, Redis caching, Kafka, RabbitMQ, Elasticsearch, the ELK stack, Prometheus and Grafana.
-
-</details>
-
-<details>
-<summary><b>Cross-platform, Android and iOS development</b></summary>
-
-- React Native with Expo, Flutter with BLoC or Riverpod, navigation, state management, Firebase, maps, payments and app store releases.
-- Android lifecycles, Kotlin coroutines, Room, DataStore, Hilt dependency injection, Kotlin Multiplatform and Compose Multiplatform.
-- SwiftUI and UIKit, ARC, Swift concurrency, Combine, Core Data, SwiftData, Keychain and Instruments.
-
-</details>
-
-<details>
-<summary><b>AI applications, agents and on-device models</b></summary>
-
-- LLM APIs, structured responses, streaming, embeddings, vector databases and document search with RAG.
-- Tool calling, agent memory, LangChain, LangGraph and Model Context Protocol (MCP).
-- LiteRT, Core ML, MediaPipe, LiteRT-LM, Gemini Nano and Apple Foundation Models.
-- Google ADK, Koog, Android App Functions and iOS App Intents.
-- AI-assisted development, debugging and code review with Cursor, GitHub Copilot, Claude and ChatGPT.
-
-</details>
-
-<details>
-<summary><b>Software engineering and project delivery</b></summary>
-
-- Data structures and algorithms, complexity analysis, object-oriented programming, database systems, operating systems and networking.
-- Design patterns, high-level and low-level system design, MVC, MVVM and Clean Architecture.
-- Technical communication in English, project scoping, estimates, demos, documentation, mentoring, stakeholder updates and ongoing maintenance.
-
-</details>
