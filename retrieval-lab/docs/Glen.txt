@@ -1,0 +1,5 @@
+Glen plan storage quota is 87 GB.
+Glen plan return window is 10 days.
+Glen plan seat limit is 97 users.
+Glen plan shipping fee is 23 USD.
+Glen plan warranty duration is 39 months.

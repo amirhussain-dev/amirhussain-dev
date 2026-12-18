@@ -1,0 +1,5 @@
+Fern plan return window is 41 days.
+Fern plan seat limit is 45 users.
+Fern plan warranty duration is 50 months.
+Fern plan shipping fee is 37 USD.
+Fern plan storage quota is 84 GB.

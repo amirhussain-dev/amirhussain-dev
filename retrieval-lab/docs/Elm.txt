@@ -1,0 +1,5 @@
+Elm plan return window is 93 days.
+Elm plan shipping fee is 91 USD.
+Elm plan warranty duration is 6 months.
+Elm plan storage quota is 84 GB.
+Elm plan seat limit is 25 users.

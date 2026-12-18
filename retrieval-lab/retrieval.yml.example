@@ -1,0 +1,12 @@
+name: Retrieval regression
+on:
+  push:
+    paths: ['retrieval-lab/**']
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 retrieval-lab/test.py

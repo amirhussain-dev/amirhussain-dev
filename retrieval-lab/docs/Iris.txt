@@ -1,0 +1,5 @@
+Iris plan seat limit is 84 users.
+Iris plan return window is 1 days.
+Iris plan warranty duration is 74 months.
+Iris plan shipping fee is 78 USD.
+Iris plan storage quota is 76 GB.

@@ -1,0 +1,5 @@
+Cedar plan seat limit is 45 users.
+Cedar plan warranty duration is 14 months.
+Cedar plan shipping fee is 2 USD.
+Cedar plan return window is 47 days.
+Cedar plan storage quota is 55 GB.

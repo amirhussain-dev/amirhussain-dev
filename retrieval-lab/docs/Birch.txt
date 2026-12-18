@@ -1,0 +1,5 @@
+Birch plan warranty duration is 87 months.
+Birch plan storage quota is 46 GB.
+Birch plan seat limit is 91 users.
+Birch plan return window is 83 days.
+Birch plan shipping fee is 33 USD.

@@ -1,0 +1,252 @@
+[
+  {
+    "question": "How long is the return period for Amber?",
+    "answer": "27 days",
+    "source": "Amber"
+  },
+  {
+    "question": "What does shipping cost for Amber?",
+    "answer": "34 USD",
+    "source": "Amber"
+  },
+  {
+    "question": "How long is warranty coverage for Amber?",
+    "answer": "50 months",
+    "source": "Amber"
+  },
+  {
+    "question": "What is the storage limit for Amber?",
+    "answer": "4 GB",
+    "source": "Amber"
+  },
+  {
+    "question": "How many seats are allowed for Amber?",
+    "answer": "25 users",
+    "source": "Amber"
+  },
+  {
+    "question": "How long is the return period for Birch?",
+    "answer": "83 days",
+    "source": "Birch"
+  },
+  {
+    "question": "What does shipping cost for Birch?",
+    "answer": "33 USD",
+    "source": "Birch"
+  },
+  {
+    "question": "How long is warranty coverage for Birch?",
+    "answer": "87 months",
+    "source": "Birch"
+  },
+  {
+    "question": "What is the storage limit for Birch?",
+    "answer": "46 GB",
+    "source": "Birch"
+  },
+  {
+    "question": "How many seats are allowed for Birch?",
+    "answer": "91 users",
+    "source": "Birch"
+  },
+  {
+    "question": "How long is the return period for Cedar?",
+    "answer": "47 days",
+    "source": "Cedar"
+  },
+  {
+    "question": "What does shipping cost for Cedar?",
+    "answer": "2 USD",
+    "source": "Cedar"
+  },
+  {
+    "question": "How long is warranty coverage for Cedar?",
+    "answer": "14 months",
+    "source": "Cedar"
+  },
+  {
+    "question": "What is the storage limit for Cedar?",
+    "answer": "55 GB",
+    "source": "Cedar"
+  },
+  {
+    "question": "How many seats are allowed for Cedar?",
+    "answer": "45 users",
+    "source": "Cedar"
+  },
+  {
+    "question": "How long is the return period for Dawn?",
+    "answer": "35 days",
+    "source": "Dawn"
+  },
+  {
+    "question": "What does shipping cost for Dawn?",
+    "answer": "92 USD",
+    "source": "Dawn"
+  },
+  {
+    "question": "How long is warranty coverage for Dawn?",
+    "answer": "9 months",
+    "source": "Dawn"
+  },
+  {
+    "question": "What is the storage limit for Dawn?",
+    "answer": "59 GB",
+    "source": "Dawn"
+  },
+  {
+    "question": "How many seats are allowed for Dawn?",
+    "answer": "56 users",
+    "source": "Dawn"
+  },
+  {
+    "question": "How long is the return period for Elm?",
+    "answer": "93 days",
+    "source": "Elm"
+  },
+  {
+    "question": "What does shipping cost for Elm?",
+    "answer": "91 USD",
+    "source": "Elm"
+  },
+  {
+    "question": "How long is warranty coverage for Elm?",
+    "answer": "6 months",
+    "source": "Elm"
+  },
+  {
+    "question": "What is the storage limit for Elm?",
+    "answer": "84 GB",
+    "source": "Elm"
+  },
+  {
+    "question": "How many seats are allowed for Elm?",
+    "answer": "25 users",
+    "source": "Elm"
+  },
+  {
+    "question": "How long is the return period for Fern?",
+    "answer": "41 days",
+    "source": "Fern"
+  },
+  {
+    "question": "What does shipping cost for Fern?",
+    "answer": "37 USD",
+    "source": "Fern"
+  },
+  {
+    "question": "How long is warranty coverage for Fern?",
+    "answer": "50 months",
+    "source": "Fern"
+  },
+  {
+    "question": "What is the storage limit for Fern?",
+    "answer": "84 GB",
+    "source": "Fern"
+  },
+  {
+    "question": "How many seats are allowed for Fern?",
+    "answer": "45 users",
+    "source": "Fern"
+  },
+  {
+    "question": "How long is the return period for Glen?",
+    "answer": "10 days",
+    "source": "Glen"
+  },
+  {
+    "question": "What does shipping cost for Glen?",
+    "answer": "23 USD",
+    "source": "Glen"
+  },
+  {
+    "question": "How long is warranty coverage for Glen?",
+    "answer": "39 months",
+    "source": "Glen"
+  },
+  {
+    "question": "What is the storage limit for Glen?",
+    "answer": "87 GB",
+    "source": "Glen"
+  },
+  {
+    "question": "How many seats are allowed for Glen?",
+    "answer": "97 users",
+    "source": "Glen"
+  },
+  {
+    "question": "How long is the return period for Haven?",
+    "answer": "51 days",
+    "source": "Haven"
+  },
+  {
+    "question": "What does shipping cost for Haven?",
+    "answer": "94 USD",
+    "source": "Haven"
+  },
+  {
+    "question": "How long is warranty coverage for Haven?",
+    "answer": "61 months",
+    "source": "Haven"
+  },
+  {
+    "question": "What is the storage limit for Haven?",
+    "answer": "66 GB",
+    "source": "Haven"
+  },
+  {
+    "question": "How many seats are allowed for Haven?",
+    "answer": "12 users",
+    "source": "Haven"
+  },
+  {
+    "question": "How long is the return period for Iris?",
+    "answer": "1 days",
+    "source": "Iris"
+  },
+  {
+    "question": "What does shipping cost for Iris?",
+    "answer": "78 USD",
+    "source": "Iris"
+  },
+  {
+    "question": "How long is warranty coverage for Iris?",
+    "answer": "74 months",
+    "source": "Iris"
+  },
+  {
+    "question": "What is the storage limit for Iris?",
+    "answer": "76 GB",
+    "source": "Iris"
+  },
+  {
+    "question": "How many seats are allowed for Iris?",
+    "answer": "84 users",
+    "source": "Iris"
+  },
+  {
+    "question": "How long is the return period for Jade?",
+    "answer": "16 days",
+    "source": "Jade"
+  },
+  {
+    "question": "What does shipping cost for Jade?",
+    "answer": "70 USD",
+    "source": "Jade"
+  },
+  {
+    "question": "How long is warranty coverage for Jade?",
+    "answer": "57 months",
+    "source": "Jade"
+  },
+  {
+    "question": "What is the storage limit for Jade?",
+    "answer": "83 GB",
+    "source": "Jade"
+  },
+  {
+    "question": "How many seats are allowed for Jade?",
+    "answer": "26 users",
+    "source": "Jade"
+  }
+]

@@ -1,0 +1,5 @@
+Amber plan seat limit is 25 users.
+Amber plan return window is 27 days.
+Amber plan warranty duration is 50 months.
+Amber plan storage quota is 4 GB.
+Amber plan shipping fee is 34 USD.

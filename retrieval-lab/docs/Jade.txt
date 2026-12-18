@@ -1,0 +1,5 @@
+Jade plan storage quota is 83 GB.
+Jade plan return window is 16 days.
+Jade plan warranty duration is 57 months.
+Jade plan shipping fee is 70 USD.
+Jade plan seat limit is 26 users.
