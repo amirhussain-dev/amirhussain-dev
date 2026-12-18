@@ -1,0 +1,73 @@
+service,level,currency,fee,hours
+Video editing,Junior,USD,13,1
+Video editing,Junior,USD,30,2
+Video editing,Junior,USD,51,3
+Video editing,Junior,USD,76,4
+Video editing,Junior,USD,105,5
+Video editing,Junior,USD,138,6
+Video editing,Junior,USD,175,7
+Video editing,Junior,USD,216,8
+Video editing,Junior,USD,261,9
+Video editing,Junior,USD,310,10
+Video editing,Junior,USD,363,11
+Video editing,Junior,USD,420,12
+Video editing,Senior,USD,26,1
+Video editing,Senior,USD,60,2
+Video editing,Senior,USD,102,3
+Video editing,Senior,USD,152,4
+Video editing,Senior,USD,210,5
+Video editing,Senior,USD,276,6
+Video editing,Senior,USD,350,7
+Video editing,Senior,USD,432,8
+Video editing,Senior,USD,522,9
+Video editing,Senior,USD,620,10
+Video editing,Senior,USD,726,11
+Video editing,Senior,USD,840,12
+Web design,Junior,USD,14,1
+Web design,Junior,USD,32,2
+Web design,Junior,USD,54,3
+Web design,Junior,USD,80,4
+Web design,Junior,USD,110,5
+Web design,Junior,USD,144,6
+Web design,Junior,USD,182,7
+Web design,Junior,USD,224,8
+Web design,Junior,USD,270,9
+Web design,Junior,USD,320,10
+Web design,Junior,USD,374,11
+Web design,Junior,USD,432,12
+Web design,Senior,USD,28,1
+Web design,Senior,USD,64,2
+Web design,Senior,USD,108,3
+Web design,Senior,USD,160,4
+Web design,Senior,USD,220,5
+Web design,Senior,USD,288,6
+Web design,Senior,USD,364,7
+Web design,Senior,USD,448,8
+Web design,Senior,USD,540,9
+Web design,Senior,USD,640,10
+Web design,Senior,USD,748,11
+Web design,Senior,USD,864,12
+Thumbnail,Junior,USD,13,1
+Thumbnail,Junior,USD,30,2
+Thumbnail,Junior,USD,51,3
+Thumbnail,Junior,USD,76,4
+Thumbnail,Junior,USD,105,5
+Thumbnail,Junior,USD,138,6
+Thumbnail,Junior,USD,175,7
+Thumbnail,Junior,USD,216,8
+Thumbnail,Junior,USD,261,9
+Thumbnail,Junior,USD,310,10
+Thumbnail,Junior,USD,363,11
+Thumbnail,Junior,USD,420,12
+Thumbnail,Senior,USD,26,1
+Thumbnail,Senior,USD,60,2
+Thumbnail,Senior,USD,102,3
+Thumbnail,Senior,USD,152,4
+Thumbnail,Senior,USD,210,5
+Thumbnail,Senior,USD,276,6
+Thumbnail,Senior,USD,350,7
+Thumbnail,Senior,USD,432,8
+Thumbnail,Senior,USD,522,9
+Thumbnail,Senior,USD,620,10
+Thumbnail,Senior,USD,726,11
+Thumbnail,Senior,USD,840,12
